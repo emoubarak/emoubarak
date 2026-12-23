@@ -11,6 +11,18 @@ Software & AI engineer: SaaS products, LLM features and browser agents, shipped 
 - [polymarket-updown-lab](https://github.com/emoubarak/polymarket-updown-lab): paper-trading research on prediction markets, tested out of sample; it found no edge after fees, and publishes the method.
 - [strata-flash-next-rtx3080-20gb](https://github.com/emoubarak/strata-flash-next-rtx3080-20gb): a 180B mixture-of-experts model on one RTX 3080, with dated, reproducible benchmarks.
 
+## Tools I run on my own machine
+
+Each one is the engine I use every day, published without my accounts and data.
+
+- [routines](https://github.com/emoubarak/routines): scheduled AI tasks on systemd timers, with a local page to review runs and approve drafts.
+- [issue-triage](https://github.com/emoubarak/issue-triage): open GitHub issues checked against the current code by a local model, read-only on GitHub.
+- [social-drafts](https://github.com/emoubarak/social-drafts): a week of LinkedIn posts per account, checked against its tone rules, scheduled on Buffer only after approval.
+- [camera-studio](https://github.com/emoubarak/camera-studio): a browser recording studio with a loop station and an Android phone camera in OBS.
+- [phone-remote](https://github.com/emoubarak/phone-remote): Android phones driven from a browser tab, H.264 decoded with WebCodecs.
+- [mashup](https://github.com/emoubarak/mashup): one song's vocals on another's beat, matched in tempo and key.
+- [satisfying-physics](https://github.com/emoubarak/satisfying-physics): physics-simulation videos with a sound on every hit, computed from code.
+
 The code of Piktechs and Amazzool is private; [moubarak.dev/portfolio](https://moubarak.dev/portfolio) describes what I built there.
 
 ## How I work
