@@ -13,7 +13,7 @@ Software & AI engineer: SaaS products, LLM features and browser agents, shipped 
 
 ## Tools I run on my own machine
 
-Each one is the engine I use every day, published without my accounts and data.
+Open versions of tools I run on my machine, without my accounts and data.
 
 - [routines](https://github.com/emoubarak/routines): scheduled AI tasks on systemd timers, with a local page to review runs and approve drafts.
 - [issue-triage](https://github.com/emoubarak/issue-triage): open GitHub issues checked against the current code by a local model, read-only on GitHub.
