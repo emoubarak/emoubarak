@@ -27,6 +27,7 @@ Open versions of tools I run on my machine, without my accounts and data.
 - [model-router](https://github.com/emoubarak/model-router): a Claude Code plugin that picks the model and effort for each prompt.
 - [mobile-shot](https://github.com/emoubarak/mobile-shot): screenshots and checks of a web page as a phone sees it, from the command line.
 - [agent-sweep](https://github.com/emoubarak/agent-sweep): clears the browsers and temp files that coding agents leave behind on a Linux machine.
+- [project-inventory](https://github.com/emoubarak/project-inventory): one page per project, with where it runs, its renewal dates and what needs fixing.
 - [mashup](https://github.com/emoubarak/mashup): one song's vocals on another's beat, matched in tempo and key.
 - [satisfying-physics](https://github.com/emoubarak/satisfying-physics): physics-simulation videos with a sound on every hit, computed from code.
 
