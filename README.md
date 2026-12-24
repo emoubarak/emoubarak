@@ -25,6 +25,8 @@ Open versions of tools I run on my machine, without my accounts and data.
 - [pocket-systemctl](https://github.com/emoubarak/pocket-systemctl): start, stop and read the logs of systemd units and podman stacks from a phone.
 - [local-inference](https://github.com/emoubarak/local-inference): one GPU shared between local language models and other jobs, with a page showing what runs on it.
 - [model-router](https://github.com/emoubarak/model-router): a Claude Code plugin that picks the model and effort for each prompt.
+- [mobile-shot](https://github.com/emoubarak/mobile-shot): screenshots and checks of a web page as a phone sees it, from the command line.
+- [agent-sweep](https://github.com/emoubarak/agent-sweep): clears the browsers and temp files that coding agents leave behind on a Linux machine.
 - [mashup](https://github.com/emoubarak/mashup): one song's vocals on another's beat, matched in tempo and key.
 - [satisfying-physics](https://github.com/emoubarak/satisfying-physics): physics-simulation videos with a sound on every hit, computed from code.
 
