@@ -20,6 +20,7 @@ Open versions of tools I run on my machine, without my accounts and data.
 - [social-drafts](https://github.com/emoubarak/social-drafts): a week of LinkedIn posts per account, checked against its tone rules, scheduled on Buffer only after approval.
 - [camera-studio](https://github.com/emoubarak/camera-studio): a browser recording studio with a loop station and an Android phone camera in OBS.
 - [phone-remote](https://github.com/emoubarak/phone-remote): Android phones driven from a browser tab, H.264 decoded with WebCodecs.
+- [model-router](https://github.com/emoubarak/model-router): a Claude Code plugin that picks the model and effort for each prompt.
 - [mashup](https://github.com/emoubarak/mashup): one song's vocals on another's beat, matched in tempo and key.
 - [satisfying-physics](https://github.com/emoubarak/satisfying-physics): physics-simulation videos with a sound on every hit, computed from code.
 
