@@ -28,6 +28,7 @@ Open versions of tools I run on my machine, without my accounts and data.
 - [mobile-shot](https://github.com/emoubarak/mobile-shot): screenshots and checks of a web page as a phone sees it, from the command line.
 - [agent-sweep](https://github.com/emoubarak/agent-sweep): clears the browsers and temp files that coding agents leave behind on a Linux machine.
 - [project-inventory](https://github.com/emoubarak/project-inventory): one page per project, with where it runs, its renewal dates and what needs fixing.
+- [content-board](https://github.com/emoubarak/content-board): what is scheduled, what is online and how it performs, across projects and accounts.
 - [mashup](https://github.com/emoubarak/mashup): one song's vocals on another's beat, matched in tempo and key.
 - [satisfying-physics](https://github.com/emoubarak/satisfying-physics): physics-simulation videos with a sound on every hit, computed from code.
 
