@@ -52,7 +52,7 @@ Each tool installs alone; those that call a language model take the one you name
 | Tool | What it does |
 |---|---|
 | [polymarket-updown-lab](https://github.com/emoubarak/polymarket-updown-lab) | Paper-trading research on prediction markets: no edge after fees, method published |
-| [strata-flash-next-rtx3080-20gb](https://github.com/emoubarak/strata-flash-next-rtx3080-20gb) | A 180B mixture-of-experts model on one RTX 3080, with dated benchmarks |
+| [strata-flash-next-egpu](https://github.com/emoubarak/strata-flash-next-egpu) | A 180B mixture-of-experts model on one consumer GPU (RTX 3080, RTX 3060 Ti), with dated benchmarks |
 
 The code of Piktechs and Amazzool is private; [moubarak.dev/portfolio](https://moubarak.dev/portfolio) describes what I built there.
 
