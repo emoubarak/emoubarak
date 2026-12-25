@@ -6,8 +6,8 @@ Software & AI engineer: SaaS products, LLM features and browser agents, shipped 
 
 - [browser-agents](https://github.com/emoubarak/browser-agents): persistent, logged-in browser profiles driven by any coding agent or a built-in autopilot; a login, captcha or final click pauses the task and hands the live page to your phone.
 - [account-state-check](https://github.com/emoubarak/account-state-check): browser-agent QA where an agent signs in as a given kind of account and a SQL query on the database decides pass or fail.
-- [hindsight](https://github.com/emoubarak/hindsight): memory for Claude Code: search past sessions by meaning and turn repeated corrections into rules.
-- [skill-router](https://github.com/emoubarak/skill-router): makes Claude Code load the skills a prompt needs; 57% to 84% of needed skills loaded on held-out prompts.
+- [hindsight](https://github.com/emoubarak/hindsight): memory for coding agents: search past sessions by meaning and turn repeated corrections into rules.
+- [skill-router](https://github.com/emoubarak/skill-router): makes a coding agent load the skills a prompt needs; 57% to 84% of needed skills loaded on held-out prompts in Claude Code.
 - [polymarket-updown-lab](https://github.com/emoubarak/polymarket-updown-lab): paper-trading research on prediction markets, tested out of sample; it found no edge after fees, and publishes the method.
 - [strata-flash-next-rtx3080-20gb](https://github.com/emoubarak/strata-flash-next-rtx3080-20gb): a 180B mixture-of-experts model on one RTX 3080, with dated, reproducible benchmarks.
 
