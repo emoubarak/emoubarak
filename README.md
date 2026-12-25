@@ -2,39 +2,57 @@
 
 Software & AI engineer: SaaS products, LLM features and browser agents, shipped to production since 2019. Co-founder & CTO of [Piktechs](https://piktechs.com), a B2B SaaS in production that I build alone, and of [Amazzool](https://amazzool.com/en/), a marketplace app for Sudan and its diaspora.
 
-## Open source
+## Featured
 
-- [browser-agents](https://github.com/emoubarak/browser-agents): persistent, logged-in browser profiles driven by any coding agent or a built-in autopilot; a login, captcha or final click pauses the task and hands the live page to your phone.
-- [account-state-check](https://github.com/emoubarak/account-state-check): browser-agent QA where an agent signs in as a given kind of account and a SQL query on the database decides pass or fail.
-- [hindsight](https://github.com/emoubarak/hindsight): memory for coding agents: search past sessions by meaning and turn repeated corrections into rules.
-- [skill-router](https://github.com/emoubarak/skill-router): makes a coding agent load the skills a prompt needs; 57% to 84% of needed skills loaded on held-out prompts in Claude Code.
-- [polymarket-updown-lab](https://github.com/emoubarak/polymarket-updown-lab): paper-trading research on prediction markets, tested out of sample; it found no edge after fees, and publishes the method.
-- [strata-flash-next-rtx3080-20gb](https://github.com/emoubarak/strata-flash-next-rtx3080-20gb): a 180B mixture-of-experts model on one RTX 3080, with dated, reproducible benchmarks.
+<table>
+<tr><td width="50%" valign="top"><a href="https://github.com/emoubarak/browser-agents"><img src="https://raw.githubusercontent.com/emoubarak/browser-agents/main/docs/assets/hero.png" alt="browser-agents" width="100%"></a><br><b><a href="https://github.com/emoubarak/browser-agents">browser-agents</a></b><br>Persistent, logged-in browsers for any coding agent. You take over for logins and captchas.</td><td width="50%" valign="top"><a href="https://github.com/emoubarak/routines"><img src="https://raw.githubusercontent.com/emoubarak/routines/main/docs/to-review.png" alt="routines" width="100%"></a><br><b><a href="https://github.com/emoubarak/routines">routines</a></b><br>AI tasks on a schedule. Their drafts wait for your approval.</td></tr>
+<tr><td width="50%" valign="top"><a href="https://github.com/emoubarak/skill-router"><img src="https://raw.githubusercontent.com/emoubarak/skill-router/main/docs/results.svg" alt="skill-router" width="100%"></a><br><b><a href="https://github.com/emoubarak/skill-router">skill-router</a></b><br>Your agent loads the skills a prompt needs: 57% to 84% on held-out prompts in Claude Code.</td><td width="50%" valign="top"><a href="https://github.com/emoubarak/account-state-check"><img src="https://raw.githubusercontent.com/emoubarak/account-state-check/main/docs/phone-paywall.png" alt="account-state-check" width="100%"></a><br><b><a href="https://github.com/emoubarak/account-state-check">account-state-check</a></b><br>A browser agent signs in as a free or paid account; a SQL query decides pass or fail.</td></tr>
+</table>
 
-## Tools I run on my own machine
+Each tool installs alone; those that call a language model take the one you name. [saddlery](https://github.com/emoubarak/saddlery) holds their shared convention.
 
-Built for my own machine, which runs nearly all of them straight from these repositories; my accounts and data stay in a private one. Each tool installs alone, and those that call a language model take the one you name. [saddlery](https://github.com/emoubarak/saddlery) holds the convention they share and an optional installer.
+## AI agents
 
-- [routines](https://github.com/emoubarak/routines): scheduled AI tasks on systemd timers, with a page to read the runs and approve drafts before anything is published.
-- [issue-triage](https://github.com/emoubarak/issue-triage): open GitHub issues checked against the current code by the model you choose; an optional loop fixes the simple ones, with a test that must fail without the fix and a second model as reviewer.
-- [social-drafts](https://github.com/emoubarak/social-drafts): a week of LinkedIn posts per account, checked against its tone rules, scheduled on Buffer only after approval.
-- [camera-studio](https://github.com/emoubarak/camera-studio): a browser recording studio with a loop station and an Android phone camera in OBS.
-- [voice-browser](https://github.com/emoubarak/voice-browser): a Chromium side panel that carries out spoken or typed commands in the browser you are signed in to.
-- [signal-bot](https://github.com/emoubarak/signal-bot): a language model in Signal groups that summarizes, transcribes, searches and sets reminders, with an admin page.
-- [phone-remote](https://github.com/emoubarak/phone-remote): Android phones driven from a browser tab, H.264 decoded with WebCodecs.
-- [hubdeck](https://github.com/emoubarak/hubdeck): one window for my self-hosted web apps, with a page that shows what needs me now.
-- [agentdesk](https://github.com/emoubarak/agentdesk): GitHub issues, a calendar and coding agent terminals in one page, from a computer or a phone.
-- [pocket-systemctl](https://github.com/emoubarak/pocket-systemctl): start, stop and read the logs of systemd units and podman stacks from a phone.
-- [local-inference](https://github.com/emoubarak/local-inference): one GPU shared between local language models and other jobs, with a page showing what runs on it.
-- [model-router](https://github.com/emoubarak/model-router): sends each task to the right model by rules you write, whatever the models.
-- [mobile-shot](https://github.com/emoubarak/mobile-shot): screenshots and checks of a web page as a phone sees it, from the command line.
-- [agent-sweep](https://github.com/emoubarak/agent-sweep): clears the browsers and temp files that coding agents leave behind on a Linux machine.
-- [project-inventory](https://github.com/emoubarak/project-inventory): one page per project, with where it runs, its renewal dates and what needs fixing.
-- [content-board](https://github.com/emoubarak/content-board): what is scheduled, what is online and how it performs, across projects and accounts.
-- [mashup](https://github.com/emoubarak/mashup): one song's vocals on another's beat, matched in tempo and key.
-- [satisfying-physics](https://github.com/emoubarak/satisfying-physics): physics-simulation videos with a sound on every hit, computed from code.
-- [sunshine-gnome-virtual-display](https://github.com/emoubarak/sunshine-gnome-virtual-display): a virtual screen for game and desktop streaming on GNOME Wayland.
-- [prompter](https://github.com/emoubarak/prompter) and [guitar-tuner](https://github.com/emoubarak/guitar-tuner): a teleprompter and a tuner for the Linux desktop.
+| Tool | What it does |
+|---|---|
+| [hindsight](https://github.com/emoubarak/hindsight) | Search past agent sessions and turn repeated corrections into rules |
+| [model-router](https://github.com/emoubarak/model-router) | Send each task to the right model, by rules you write |
+| [issue-triage](https://github.com/emoubarak/issue-triage) | Check open GitHub issues against the current code |
+| [agentdesk](https://github.com/emoubarak/agentdesk) | GitHub issues, calendar and agent terminals in one page |
+| [voice-browser](https://github.com/emoubarak/voice-browser) | Spoken or typed commands in your signed-in browser |
+| [llm-bot](https://github.com/emoubarak/llm-bot) | An assistant in your Signal group, on the model you choose |
+| [agent-sweep](https://github.com/emoubarak/agent-sweep) | Clear the browsers and temp files agents leave behind |
+| [mobile-shot](https://github.com/emoubarak/mobile-shot) | Check a web page as a phone sees it, from the command line |
+
+## Self-hosted apps
+
+| Tool | What it does |
+|---|---|
+| [local-inference](https://github.com/emoubarak/local-inference) | Share one GPU between local models and other jobs |
+| [hubdeck](https://github.com/emoubarak/hubdeck) | Your self-hosted web apps in one window |
+| [pocket-systemctl](https://github.com/emoubarak/pocket-systemctl) | Restart a failed service from your phone |
+| [project-inventory](https://github.com/emoubarak/project-inventory) | Where each project is hosted and what expires next |
+| [phone-remote](https://github.com/emoubarak/phone-remote) | Use an Android phone from a browser tab |
+| [content-board](https://github.com/emoubarak/content-board) | What is scheduled, online and performing, across accounts |
+| [social-drafts](https://github.com/emoubarak/social-drafts) | A week of social posts drafted from your documents, published after approval |
+
+## Desktop and media
+
+| Tool | What it does |
+|---|---|
+| [camera-studio](https://github.com/emoubarak/camera-studio) | Recording studio with a loop station, on Linux |
+| [sunshine-gnome-virtual-display](https://github.com/emoubarak/sunshine-gnome-virtual-display) | A virtual screen for streaming on GNOME Wayland |
+| [satisfying-physics](https://github.com/emoubarak/satisfying-physics) | Physics videos with a sound on every hit, computed from code |
+| [mashup](https://github.com/emoubarak/mashup) | One song's vocals on another's beat |
+| [prompter](https://github.com/emoubarak/prompter) | A teleprompter from a Markdown file |
+| [guitar-tuner](https://github.com/emoubarak/guitar-tuner) | A guitar tuner for the Linux desktop |
+
+## Research
+
+| Tool | What it does |
+|---|---|
+| [polymarket-updown-lab](https://github.com/emoubarak/polymarket-updown-lab) | Paper-trading research on prediction markets: no edge after fees, method published |
+| [strata-flash-next-rtx3080-20gb](https://github.com/emoubarak/strata-flash-next-rtx3080-20gb) | A 180B mixture-of-experts model on one RTX 3080, with dated benchmarks |
 
 The code of Piktechs and Amazzool is private; [moubarak.dev/portfolio](https://moubarak.dev/portfolio) describes what I built there.
 
