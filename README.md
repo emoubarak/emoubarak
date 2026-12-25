@@ -33,7 +33,7 @@ Each tool installs alone; those that call a language model take the one you name
 | [pocket-systemctl](https://github.com/emoubarak/pocket-systemctl) | Restart a failed service from your phone |
 | [project-inventory](https://github.com/emoubarak/project-inventory) | Where each project is hosted and what expires next |
 | [phone-remote](https://github.com/emoubarak/phone-remote) | Use an Android phone from a browser tab |
-| [content-board](https://github.com/emoubarak/content-board) | What is scheduled, online and performing, across accounts |
+| [content-board](https://github.com/emoubarak/content-board) | What is scheduled, online and performing across accounts, and the replies to approve |
 | [social-drafts](https://github.com/emoubarak/social-drafts) | A week of social posts drafted from your documents, published after approval |
 
 ## Desktop and media
