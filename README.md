@@ -7,7 +7,7 @@ Software & AI engineer: SaaS products, LLM features and browser agents, shipped 
 - [browser-agents](https://github.com/emoubarak/browser-agents): persistent, logged-in browser profiles driven by any coding agent or a built-in autopilot; a login, captcha or final click pauses the task and hands the live page to your phone.
 - [account-state-check](https://github.com/emoubarak/account-state-check): browser-agent QA where an agent signs in as a given kind of account and a SQL query on the database decides pass or fail.
 - [hindsight](https://github.com/emoubarak/hindsight): memory for Claude Code: search past sessions by meaning and turn repeated corrections into rules.
-- [prompt-router](https://github.com/emoubarak/prompt-router): picks the skills and the model each prompt needs; its skill rules took Claude Code from 57% to 84% of needed skills loaded on held-out prompts.
+- [claude-skill-router](https://github.com/emoubarak/claude-skill-router): makes Claude Code load the skills a prompt needs; 57% to 84% of needed skills loaded on held-out prompts.
 - [polymarket-updown-lab](https://github.com/emoubarak/polymarket-updown-lab): paper-trading research on prediction markets, tested out of sample; it found no edge after fees, and publishes the method.
 - [strata-flash-next-rtx3080-20gb](https://github.com/emoubarak/strata-flash-next-rtx3080-20gb): a 180B mixture-of-experts model on one RTX 3080, with dated, reproducible benchmarks.
 
@@ -26,6 +26,7 @@ Built for my own machine, which runs nearly all of them straight from these repo
 - [agentdesk](https://github.com/emoubarak/agentdesk): GitHub issues, a calendar and coding agent terminals in one page, from a computer or a phone.
 - [pocket-systemctl](https://github.com/emoubarak/pocket-systemctl): start, stop and read the logs of systemd units and podman stacks from a phone.
 - [local-inference](https://github.com/emoubarak/local-inference): one GPU shared between local language models and other jobs, with a page showing what runs on it.
+- [model-router](https://github.com/emoubarak/model-router): sends each task to the right model by rules you write, whatever the models.
 - [mobile-shot](https://github.com/emoubarak/mobile-shot): screenshots and checks of a web page as a phone sees it, from the command line.
 - [agent-sweep](https://github.com/emoubarak/agent-sweep): clears the browsers and temp files that coding agents leave behind on a Linux machine.
 - [project-inventory](https://github.com/emoubarak/project-inventory): one page per project, with where it runs, its renewal dates and what needs fixing.
