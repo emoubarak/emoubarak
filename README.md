@@ -15,7 +15,7 @@ Each tool installs alone; those that call a language model take the one you name
 
 | Tool | What it does |
 |---|---|
-| [hindsight](https://github.com/mahdidaemon/hindsight) | Search past agent sessions and turn repeated corrections into rules |
+| [hindsight](https://github.com/mahdidaemon/hindsight) | Local cross-agent session memory and search (Antigravity, OpenCode, Codex, Pi, Claude Code) |
 | [model-router](https://github.com/mahdidaemon/model-router) | Send each task to the right model, by rules you write |
 | [routines](https://github.com/mahdidaemon/routines) | AI tasks on a schedule; their drafts wait for your approval |
 | [issue-triage](https://github.com/mahdidaemon/issue-triage) | Evidence-based issue triage and sandboxed AI fix/review PR loop with test proofs and fallback chains |
