@@ -34,7 +34,6 @@ Each tool installs alone; those that call a language model take the one you name
 | [project-inventory](https://github.com/mahdidaemon/project-inventory) | Where each project is hosted and what expires next |
 | [phone-remote](https://github.com/mahdidaemon/phone-remote) | Use an Android phone from a browser tab |
 | [content-board](https://github.com/mahdidaemon/content-board) | What is scheduled, online and performing across accounts, and the replies to approve |
-| [social-drafts](https://github.com/mahdidaemon/social-drafts) | A week of social posts drafted from your documents, published after approval |
 
 ## Desktop and media
 
